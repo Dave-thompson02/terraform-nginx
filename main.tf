@@ -11,7 +11,7 @@ provider "kubernetes" {
 }
 variable "page_content" {
     type = string
-    default = "<h1>Version 1 - Nginx via Terraform</h1>"
+    default = "<h1>Version 2 - Now it's different....?</h1>"
 }
 resource "kubernetes_config_map" "nginx_index" {
     metadata { 
